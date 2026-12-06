@@ -7,3 +7,57 @@
 .project-image{margin:12px 0 20px;max-width:660px}.project-image img{display:block;width:100%;height:auto;object-fit:contain}.project-image figcaption{font-size:.85rem;color:var(--muted);margin-top:5px}.award-entry .image-link{align-self:start}.award-entry img{width:100%;height:auto;max-height:none;object-fit:contain}.image-link img{image-rendering:auto}
 
 .transcript-section{margin:24px 0}.transcript-preview{display:block;width:100%;height:720px;border:1px solid var(--rule);border-radius:4px;margin:12px 0}.portrait{height:auto;object-fit:contain}@media(max-width:650px){.transcript-preview{height:480px}}
+
+/* Responsive layout for phones and tablets. Desktop styling stays intact. */
+@media screen and (max-width: 900px) {
+  main, .sitebar-inner { width: 100%; min-width: 0; }
+  main { overflow-wrap: anywhere; }
+  main img, main video, main iframe, main svg { max-width: 100%; }
+  main img { height: auto; }
+  .paper-entry > *, .award-entry > *, .course-group { min-width: 0; }
+}
+@media screen and (max-width: 750px) {
+  .sitebar { position: static; }
+  .sitebar-inner { flex-direction: column; align-items: stretch; gap: 6px; padding: 10px 16px; }
+  .sitebar .header-social { justify-content: center; flex-wrap: wrap; gap: 4px; }
+  .header-social a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; }
+  .sitebar nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; width: 100%; }
+  .sitebar nav a { display: flex; align-items: center; justify-content: center; text-align: center; min-height: 44px; padding: 6px 3px; white-space: normal; overflow-wrap: anywhere; font-size: .95rem; border-radius: 4px; }
+  .sitebar nav a[aria-current] { background: #fff3e7; }
+  main { margin: 24px auto 0; padding: 0 18px; font-size: 16px; line-height: 1.6; min-height: 0; }
+  h1 { font-size: clamp(1.65rem, 5.5vw, 2.2rem); }
+  h2 { font-size: 1.55rem; }
+  h3 { font-size: 1.2rem; }
+  .subtitle, .sub, .meta { line-height: 1.5; }
+  .paper-entry, .award-entry { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .paper-entry figure, .paper-entry > .image-link, .award-entry figure, .award-entry > .image-link { width: 100%; max-width: 420px; margin: 0 auto; }
+  .paper-entry img { max-height: 260px; }
+  .award-entry img { max-height: 360px; }
+  .paper-button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; padding: 8px 12px; max-width: 100%; white-space: normal; }
+  .course-table { font-size: .9rem; }
+  .course-table col.course-code-col { width: 25%; }
+  .course-table col.course-grade-col { width: 12%; }
+  .course-table td { padding: 8px 6px 8px 0; }
+  .course-table td.course-code { overflow-wrap: anywhere; }
+  .course-table td.course-grade { padding-right: 0; }
+  .course-instructor { font-size: .82rem; }
+  .academic-school { padding: .8rem; }
+  .project-list, .research-reading, .notable, main ul, main ol { padding-left: 1.25rem; }
+  .project-list .details { font-size: 1rem; }
+  .site-footer { padding: 24px 16px; margin-top: 30px; }
+  article[id], h3[id], li[id], #awards, #news, #selected-papers { scroll-margin-top: 16px; }
+}
+@media screen and (max-width: 560px) {
+  .portrait { float: none; width: auto; max-width: 72%; max-height: 250px; margin: 0 auto 18px; }
+  main > header > h1, main > header > .subtitle { text-align: center; }
+  .paper-entry, .award-entry { margin: 20px 0; }
+}
+@media screen and (max-width: 360px) {
+  main { padding: 0 12px; }
+  .sitebar-inner { padding-inline: 10px; }
+  .sitebar nav a { font-size: .85rem; }
+  .course-table { font-size: .85rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
