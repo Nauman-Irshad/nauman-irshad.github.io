@@ -96,3 +96,6 @@
 .paper-entry,.vertical-project,.award-entry,.award-entry.vertical-award{border-bottom:1px solid #b8b8b8;padding-bottom:22px;margin-bottom:22px;}
 .paper-entry{margin-top:22px;}
 @media(max-width:750px){.paper-entry,.vertical-project,.award-entry,.award-entry.vertical-award{border-bottom:1px solid #969696;padding-bottom:24px;margin-bottom:24px;}.paper-entry{margin-top:24px;}}
+
+/* Header without a second portrait; retain photo favicon and main profile portrait. */
+@media(max-width:750px){.sitebar-inner{display:flex;flex-direction:column;align-items:stretch;gap:4px}.sitebar .header-social{justify-content:flex-end}.sitebar nav{width:100%}}
